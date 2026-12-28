@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.fluum/mcp",
+  "description": "Sales intelligence for B2B teams: real-time buying intent and signals for complex buyers.",
+  "repository": {
+    "url": "https://github.com/fluum-ai/fluum-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.fluum.ai/v1/mcp"
+    }
+  ]
+}
