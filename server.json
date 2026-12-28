@@ -1,12 +1,32 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.fluum/mcp",
+  "title": "Fluum",
+  "websiteUrl": "https://fluum.ai",
+  "icons": [
+    {
+      "src": "https://app.fluum.ai/images/fluum-logo-square.png",
+      "sizes": [
+        "204x204"
+      ],
+      "mimeType": "image/png",
+      "theme": "light"
+    },
+    {
+      "src": "https://app.fluum.ai/images/fluum-logo-square.png",
+      "sizes": [
+        "204x204"
+      ],
+      "mimeType": "image/png",
+      "theme": "dark"
+    }
+  ],
   "description": "Sales intelligence for B2B teams: real-time buying intent and signals for complex buyers.",
   "repository": {
     "url": "https://github.com/fluum-ai/fluum-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
