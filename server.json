@@ -21,12 +21,12 @@
       "theme": "dark"
     }
   ],
-  "description": "Sales intelligence for B2B teams: real-time buying intent and signals for complex buyers.",
+  "description": "Sales intelligence for B2B teams: buying signals and predictive insights on accounts about to buy.",
   "repository": {
     "url": "https://github.com/fluum-ai/fluum-mcp",
     "source": "github"
   },
-  "version": "1.0.2",
+  "version": "1.0.3",
   "remotes": [
     {
       "type": "streamable-http",
