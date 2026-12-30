@@ -2,6 +2,8 @@
 
 # Fluum MCP server: B2B buying signals in Claude, ChatGPT and any AI assistant
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fluum-ai-fluum-mcp-a68e9d2f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fluum-ai-fluum-mcp-a68e9d2f)
+
 The official Fluum MCP server connects your AI assistant to [Fluum](https://fluum.ai), the sales intelligence platform built on custom intent. Ask which enterprise accounts are about to buy, why now, and who is on the buying committee, and get the answer from your own Fluum alerts.
 
 | | |
